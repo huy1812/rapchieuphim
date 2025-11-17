@@ -1,0 +1,84 @@
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\DAL.dll
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\DAL.pdb
+D:\Workplace\Visual_Studio\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\Workplace\Visual_Studio\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\Workplace\Visual_Studio\RapPhim\DAL\obj\Debug\DAL.dll
+D:\Workplace\Visual_Studio\RapPhim\DAL\obj\Debug\DAL.pdb
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\DAL.dll.config
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\EntityFramework.dll
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\EntityFramework.xml
+D:\Workplace\Visual_Studio\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\Workplace\Visual_Studio\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\DAL.dll.config
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\DAL.dll
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\DAL.pdb
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\EntityFramework.dll
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\EntityFramework.xml
+D:\DownloadD\j\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownloadD\j\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\DownloadD\j\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\DownloadD\j\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\DownloadD\j\RapPhim\DAL\obj\Debug\DAL.dll
+D:\DownloadD\j\RapPhim\DAL\obj\Debug\DAL.pdb
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\DAL.dll.config
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\DAL.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\DAL.pdb
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\EntityFramework.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\EntityFramework.xml
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\obj\Debug\DAL.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\DAL\obj\Debug\DAL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\DAL.dll.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\DAL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\DAL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\EntityFramework.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\EntityFramework.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\obj\Debug\DAL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\DAL\obj\Debug\DAL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\DAL.dll.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\DAL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\DAL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\EntityFramework.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\EntityFramework.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\obj\Debug\DAL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\DAL\obj\Debug\DAL.pdb
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\DAL.dll.config
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\DAL.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\DAL.pdb
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\EntityFramework.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\EntityFramework.xml
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\obj\Debug\DAL.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\DAL\obj\Debug\DAL.pdb
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\DAL.dll.config
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\DAL.dll
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\DAL.pdb
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\EntityFramework.dll
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\EntityFramework.xml
+D:\C#\LTwindow\RapPhim\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\C#\LTwindow\RapPhim\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\C#\LTwindow\RapPhim\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\C#\LTwindow\RapPhim\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\C#\LTwindow\RapPhim\DAL\obj\Debug\DAL.dll
+D:\C#\LTwindow\RapPhim\DAL\obj\Debug\DAL.pdb

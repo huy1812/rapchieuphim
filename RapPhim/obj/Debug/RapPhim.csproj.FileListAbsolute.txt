@@ -1,0 +1,252 @@
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\BLL.dll
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\DAL.dll
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\BLL.pdb
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\DAL.pdb
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.qLySuatChieu.resources
+D:\Workplace\Visual_Studio\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\BLL.dll
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\DAL.dll
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\BLL.pdb
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\DAL.pdb
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+D:\DownloadD\j\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.qLySuatChieu.resources
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
+D:\DownloadD\j\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatPhim.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.qLySuatChieu.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatPhim.resources
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\BLL.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\DAL.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\BLL.pdb
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\DAL.pdb
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+D:\DownloadD\RapPhim (2) (1)\RapPhim\RapPhim\obj\Debug\RapPhim.fDatVe.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.qlNhanSu.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\BLL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\DAL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\BLL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\DAL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.qlThucAn.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.TaiKhoanNV.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.fThucAn.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.dsThucAn.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatVoucher.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.fVoucher.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.fSuCo.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.Thay_Đổi_Thông_Tin.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatLoi.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.qlThongKe.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.ThongKeTQ.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.tkKhachHang.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.tkPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim\RapPhim\obj\Debug\RapPhim.tkSanPham.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\BLL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\DAL.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\BLL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\DAL.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.dsThucAn.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fSuCo.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fThucAn.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.qlNhanSu.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.qlThongKe.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.qlThucAn.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.TaiKhoanNV.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.Thay_Đổi_Thông_Tin.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatLoi.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatVoucher.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fVoucher.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.ThongKeTQ.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.tkKhachHang.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.tkPhim.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.tkSanPham.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLySuatChieu.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fThemSuatChieu.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fDatVe.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.fChonMon.resources
+C:\Users\pdtua\Desktop\RapPhim\RapPhim1\RapPhim\RapPhim\obj\Debug\RapPhim.ThanhToanHoaDon.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\BLL.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\DAL.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\BLL.pdb
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\DAL.pdb
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.dsThucAn.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fDatVe.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLySuatChieu.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fSuCo.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fThemSuatChieu.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fThucAn.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.qlNhanSu.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.qlThongKe.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.qlThucAn.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.TaiKhoanNV.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.ThanhToanHoaDon.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.Thay_Đổi_Thông_Tin.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatLoi.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatPhim.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatVoucher.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.fVoucher.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.ThongKeTQ.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.tkKhachHang.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.tkPhim.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.tkSanPham.resources
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+D:\DownloadD\RapPhim (2) (4)\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\RapPhim.exe.config
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\RapPhim.exe
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\RapPhim.pdb
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\BLL.dll
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\DAL.dll
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\EntityFramework.dll
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.dll
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\BLL.pdb
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\BLL.dll.config
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\DAL.pdb
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\DAL.dll.config
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\EntityFramework.xml
+D:\C#\LTwindow\RapPhim\RapPhim\bin\Debug\EntityFramework.SqlServer.xml
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.AssemblyReference.cache
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.exe.config
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.dsThucAn.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fCaNhan.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fDatVe.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fLogin.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLySuatChieu.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fSuCo.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fThemSuatChieu.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fThucAn.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fQuanLyPhim.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\GUI_RapPhim.fQuanLyRapPhim.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.Properties.Resources.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.qlNhanSu.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.qlThongKe.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.qlThucAn.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.TaiKhoanNV.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.ThanhToanHoaDon.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.Thay_Đổi_Thông_Tin.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatLoi.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatPhim.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.themVaCapNhatVoucher.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.fVoucher.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.ThongKeTQ.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.tkKhachHang.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.tkPhim.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.tkSanPham.resources
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.GenerateResource.cache
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.CoreCompileInputs.cache
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.csproj.Up2Date
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.exe
+D:\C#\LTwindow\RapPhim\RapPhim\obj\Debug\RapPhim.pdb
