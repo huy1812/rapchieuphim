@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -9,13 +9,13 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
 using BLL;
-using DAL;
+
 namespace RapPhim
 {
     public partial class ThongKeTQ : UserControl
     {
         private ThongKeService tk = new ThongKeService();
-        private Rap_Phim_Data db = new Rap_Phim_Data();
+
         public ThongKeTQ()
         {
             InitializeComponent();
@@ -216,7 +216,7 @@ namespace RapPhim
             }
             else
             {
-                MessageBox.Show("Please select an option in the first combobox.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Vui lòng chọn tùy chọn thống kê.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

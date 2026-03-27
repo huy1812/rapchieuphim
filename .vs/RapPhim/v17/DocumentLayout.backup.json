@@ -3,112 +3,124 @@
   "WorkspaceRootPath": "D:\\C#\\LTwindow\\RapPhim\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|d:\\c#\\ltwindow\\rapphim\\dal\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:dal\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\fquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\dal\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:dal\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\fquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\AccountService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\AccountService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\fquanlyrapphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlyrapphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\fquanlyrapphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlyrapphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\fquanlysuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlysuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyPhim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:RapPhim\\fQuanLyPhim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|d:\\c#\\ltwindow\\rapphim\\dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\fquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlyphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\fquanlysuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlysuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\voucherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\voucherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\DAL\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:DAL\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\fthucan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\RapPhim\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:RapPhim\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\fthucan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fthucan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\fthemsuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\fthemsuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fthemsuatchieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|d:\\c#\\ltwindow\\rapphim\\rapphim\\themvacapnhatvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\themvacapnhatvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\fquanlyrapphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\fquanlyrapphim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\themvacapnhatvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\themvacapnhatvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\DAL\\Voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:DAL\\Voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\dal\\voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:dal\\voucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\qlnhansu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\qlnhansu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\RapPhim\\qlNhanSu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:RapPhim\\qlNhanSu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\qlnhansu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\qlnhansu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\nhanvienservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\nhanvienservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\KhachHangService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\KhachHangService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\khachhangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\khachhangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\HoaDonService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\HoaDonService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\hoadonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\hoadonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\PhongService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\PhongService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\sucoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\sucoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\SuCoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\SuCoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\phongservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\phongservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\SuatChieuService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\SuatChieuService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\suatchieuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\suatchieuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\RapPhim\\qlThucAn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:RapPhim\\qlThucAn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\qlthucan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\qlthucan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\ThongKeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\ThongKeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\bll\\thongkeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:bll\\thongkeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\DAL\\Rap_Phim_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:DAL\\Rap_Phim_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|D:\\C#\\LTwindow\\RapPhim\\dal\\rap_phim_data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8CF98F15-70C5-4512-BC1E-9AA2070CDDD5}|DAL\\DAL.csproj|solutionrelative:dal\\rap_phim_data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\App.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\VoucherService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\VoucherService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|D:\\C#\\LTwindow\\RapPhim\\BLL\\NhanVienService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5759A2E-5F20-4FB8-B9EB-76BB57A6A758}|BLL\\BLL.csproj|solutionrelative:BLL\\NhanVienService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\RapPhim\\themVaCapNhatVoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:RapPhim\\themVaCapNhatVoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|D:\\C#\\LTwindow\\RapPhim\\rapphim\\themvacapnhatvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{74F81B83-64BC-4526-958E-302CEBDA978D}|RapPhim\\RapPhim.csproj|solutionrelative:rapphim\\themvacapnhatvoucher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -118,15 +130,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 243,
-          "SelectedChildIndex": 24,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Bookmark",
@@ -138,7 +146,44 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\DAL\\SanPham.cs",
+              "RelativeDocumentMoniker": "DAL\\SanPham.cs",
+              "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\DAL\\SanPham.cs",
+              "RelativeToolTip": "DAL\\SanPham.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:17:50.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "TaiKhoan.cs",
+              "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\DAL\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "DAL\\TaiKhoan.cs",
+              "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\DAL\\TaiKhoan.cs",
+              "RelativeToolTip": "DAL\\TaiKhoan.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:17:47.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fQuanLyRapPhim.cs",
+              "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyRapPhim.cs",
+              "RelativeDocumentMoniker": "RapPhim\\fQuanLyRapPhim.cs",
+              "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyRapPhim.cs",
+              "RelativeToolTip": "RapPhim\\fQuanLyRapPhim.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:10:06.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "fQuanLyPhim.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyPhim.cs",
               "RelativeDocumentMoniker": "RapPhim\\fQuanLyPhim.cs",
@@ -146,36 +191,33 @@
               "RelativeToolTip": "RapPhim\\fQuanLyPhim.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:48:08.339Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T11:48:08.339Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "fQuanLyPhim.cs [Design]",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyPhim.cs",
               "RelativeDocumentMoniker": "RapPhim\\fQuanLyPhim.cs",
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyPhim.cs [Design]",
               "RelativeToolTip": "RapPhim\\fQuanLyPhim.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:47:56.154Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-17T11:47:56.154Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "fQuanLySuatChieu.cs [Design]",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLySuatChieu.cs",
               "RelativeDocumentMoniker": "RapPhim\\fQuanLySuatChieu.cs",
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLySuatChieu.cs [Design]",
               "RelativeToolTip": "RapPhim\\fQuanLySuatChieu.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:47:53.274Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-17T11:47:53.274Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "packages.config",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\DAL\\packages.config",
               "RelativeDocumentMoniker": "DAL\\packages.config",
@@ -183,12 +225,11 @@
               "RelativeToolTip": "DAL\\packages.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-11-17T11:45:38.904Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T11:45:38.904Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "App.config",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\App.config",
               "RelativeDocumentMoniker": "RapPhim\\App.config",
@@ -196,8 +237,7 @@
               "RelativeToolTip": "RapPhim\\App.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-11-17T11:43:16.425Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-17T11:43:16.425Z"
             },
             {
               "$type": "Document",
@@ -208,8 +248,7 @@
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fThucAn.cs [Design]",
               "RelativeToolTip": "RapPhim\\fThucAn.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:43:13.527Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-17T11:43:13.527Z"
             },
             {
               "$type": "Document",
@@ -220,8 +259,7 @@
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fThemSuatChieu.cs [Design]",
               "RelativeToolTip": "RapPhim\\fThemSuatChieu.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:43:12.302Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-17T11:43:12.302Z"
             },
             {
               "$type": "Document",
@@ -232,24 +270,22 @@
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fLogin.cs [Design]",
               "RelativeToolTip": "RapPhim\\fLogin.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:43:10.837Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-17T11:43:10.837Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
               "Title": "fQuanLyRapPhim.cs [Design]",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyRapPhim.cs",
               "RelativeDocumentMoniker": "RapPhim\\fQuanLyRapPhim.cs",
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\fQuanLyRapPhim.cs [Design]",
               "RelativeToolTip": "RapPhim\\fQuanLyRapPhim.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T11:43:04.706Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-11-17T11:43:04.706Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 14,
               "Title": "Voucher.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\DAL\\Voucher.cs",
               "RelativeDocumentMoniker": "DAL\\Voucher.cs",
@@ -261,7 +297,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 15,
               "Title": "qlNhanSu.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\qlNhanSu.cs",
               "RelativeDocumentMoniker": "RapPhim\\qlNhanSu.cs",
@@ -273,18 +309,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 16,
               "Title": "qlNhanSu.cs [Design]",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\qlNhanSu.cs",
               "RelativeDocumentMoniker": "RapPhim\\qlNhanSu.cs",
-              "ToolTip": "D:\\DownloadD\\RapPhim (2) (4)\\RapPhim\\RapPhim\\qlNhanSu.cs [Design]",
-              "RelativeToolTip": "..\\..\\..\\DownloadD\\RapPhim (2) (4)\\RapPhim\\RapPhim\\qlNhanSu.cs [Design]",
+              "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\qlNhanSu.cs [Design]",
+              "RelativeToolTip": "RapPhim\\qlNhanSu.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-01-07T03:28:15.907Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 17,
               "Title": "KhachHangService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\KhachHangService.cs",
               "RelativeDocumentMoniker": "BLL\\KhachHangService.cs",
@@ -296,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 18,
               "Title": "HoaDonService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\HoaDonService.cs",
               "RelativeDocumentMoniker": "BLL\\HoaDonService.cs",
@@ -308,7 +344,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 19,
               "Title": "PhongService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\PhongService.cs",
               "RelativeDocumentMoniker": "BLL\\PhongService.cs",
@@ -320,7 +356,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 20,
               "Title": "SuCoService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\SuCoService.cs",
               "RelativeDocumentMoniker": "BLL\\SuCoService.cs",
@@ -332,7 +368,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 21,
               "Title": "SuatChieuService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\SuatChieuService.cs",
               "RelativeDocumentMoniker": "BLL\\SuatChieuService.cs",
@@ -344,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 22,
               "Title": "qlThucAn.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\qlThucAn.cs",
               "RelativeDocumentMoniker": "RapPhim\\qlThucAn.cs",
@@ -356,7 +392,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 23,
               "Title": "ThongKeService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\ThongKeService.cs",
               "RelativeDocumentMoniker": "BLL\\ThongKeService.cs",
@@ -368,7 +404,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 24,
               "Title": "Rap_Phim_Data.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\DAL\\Rap_Phim_Data.cs",
               "RelativeDocumentMoniker": "DAL\\Rap_Phim_Data.cs",
@@ -380,20 +416,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "AccountService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\AccountService.cs",
               "RelativeDocumentMoniker": "BLL\\AccountService.cs",
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\BLL\\AccountService.cs",
               "RelativeToolTip": "BLL\\AccountService.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwDgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwEQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-07T03:11:51.413Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-01-07T03:11:51.413Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 25,
               "Title": "App.config",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\App.config",
               "RelativeDocumentMoniker": "BLL\\App.config",
@@ -401,25 +436,23 @@
               "RelativeToolTip": "BLL\\App.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-01-07T03:08:12.613Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-01-07T03:08:12.613Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "App.config",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\DAL\\App.config",
               "RelativeDocumentMoniker": "DAL\\App.config",
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\DAL\\App.config",
               "RelativeToolTip": "DAL\\App.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABmAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwA0AAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-01-07T03:04:17.521Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-01-07T03:04:17.521Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 26,
               "Title": "VoucherService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\VoucherService.cs",
               "RelativeDocumentMoniker": "BLL\\VoucherService.cs",
@@ -427,12 +460,11 @@
               "RelativeToolTip": "BLL\\VoucherService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-07T02:00:38.887Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-01-07T02:00:38.887Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 27,
               "Title": "NhanVienService.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\BLL\\NhanVienService.cs",
               "RelativeDocumentMoniker": "BLL\\NhanVienService.cs",
@@ -444,7 +476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 28,
               "Title": "themVaCapNhatVoucher.cs",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\themVaCapNhatVoucher.cs",
               "RelativeDocumentMoniker": "RapPhim\\themVaCapNhatVoucher.cs",
@@ -452,20 +484,18 @@
               "RelativeToolTip": "RapPhim\\themVaCapNhatVoucher.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAowDYAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-07T01:38:23.985Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-01-07T01:38:23.985Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 29,
               "Title": "themVaCapNhatVoucher.cs [Design]",
               "DocumentMoniker": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\themVaCapNhatVoucher.cs",
               "RelativeDocumentMoniker": "RapPhim\\themVaCapNhatVoucher.cs",
               "ToolTip": "D:\\C#\\LTwindow\\RapPhim\\RapPhim\\themVaCapNhatVoucher.cs [Design]",
               "RelativeToolTip": "RapPhim\\themVaCapNhatVoucher.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-07T01:38:21.708Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-01-07T01:38:21.708Z"
             }
           ]
         },
