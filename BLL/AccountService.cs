@@ -1,6 +1,7 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using DAL;
@@ -14,33 +15,44 @@ namespace BLL
         {
             return db.TaiKhoans.FirstOrDefault(a => a.TenDangNhap == username);
         }
+        /// <summary>Băm chuỗi thành MD5 hex lowercase.</summary>
+        public static string HashMD5(string input)
+        {
+            using (var md5 = MD5.Create())
+            {
+                byte[] bytes = md5.ComputeHash(Encoding.UTF8.GetBytes(input));
+                var sb = new StringBuilder();
+                foreach (byte b in bytes)
+                    sb.Append(b.ToString("x2"));
+                return sb.ToString();
+            }
+        }
+
         public bool Login(string username, string password)
         {
-            var account = db.TaiKhoans.FirstOrDefault(a => a.TenDangNhap == username && a.MatKhau == password); ;
-            if (account != null)
-            {
-                return true;
-            }
-            return false;
+            string hashed = HashMD5(password);
+            var account = db.TaiKhoans.FirstOrDefault(a => a.TenDangNhap == username && a.MatKhau == hashed);
+            return account != null;
         }
+
         public bool adminOrUser(string username)
         {
             var account = findAcc(username);
-            if (account.NhanVien.ChucVu == "Quản Lý")
-            {
-                return true;
-            }
-            return false;
+            if (account == null) return false;
+            return account.NhanVien?.ChucVu == "Quản Lý";
         }
 
-        public void Update(int maTK, string text)
+        public void Update(int maTK, string newPassword)
         {
             var acc = db.TaiKhoans.FirstOrDefault(a => a.MaTK == maTK);
-            acc.MatKhau = text;
+            if (acc == null) throw new Exception("Không tìm thấy tài khoản.");
+            acc.MatKhau = HashMD5(newPassword);
             db.SaveChanges();
         }
         public void addAcc(TaiKhoan tk)
         {
+            // Hash mật khẩu trước khi lưu
+            tk.MatKhau = HashMD5(tk.MatKhau);
             var existingTaiKhoan = db.TaiKhoans.Find(tk.MaTK);
             if (existingTaiKhoan == null)
             {

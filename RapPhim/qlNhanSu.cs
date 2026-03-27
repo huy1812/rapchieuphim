@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -62,12 +62,12 @@ namespace RapPhim
 
         private NhanVien GetNhanVienFromInput(bool isUpdate = false)
         {
-            if (txtMaNV == null || txtHoTen == null || dtpNgaySinh == null || rbNam == null || rbNu == null || txtEmail == null || txtSoDienThoai == null || txtLuong == null || cmbChucVu == null || dtpNgayVaoLam == null || pictureBox1 == null)
+            // Kiểm tra các trường bắt buộc không được để trống
+            if (string.IsNullOrEmpty(txtMaNV.Text) || string.IsNullOrEmpty(txtHoTen.Text) ||
+                string.IsNullOrEmpty(txtEmail.Text) || string.IsNullOrEmpty(txtSoDienThoai.Text) ||
+                string.IsNullOrEmpty(txtLuong.Text) || cmbChucVu.SelectedItem == null)
             {
-                if (string.IsNullOrEmpty(txtMaNV.Text) || string.IsNullOrEmpty(txtHoTen.Text) || string.IsNullOrEmpty(txtEmail.Text) || string.IsNullOrEmpty(txtSoDienThoai.Text) || string.IsNullOrEmpty(txtLuong.Text) || cmbChucVu.SelectedItem == null)
-                {
-                    throw new InvalidOperationException("Vui lòng nhập đủ thông tin.");
-                }
+                throw new InvalidOperationException("Vui lòng nhập đủ thông tin.");
             }
             if (!int.TryParse(txtMaNV.Text, out int maNV))
             {
@@ -276,16 +276,26 @@ namespace RapPhim
 
         private void btnXoa_Click_1(object sender, EventArgs e)
         {
-            if (txtMaNV.Text == "")
+            if (string.IsNullOrEmpty(txtMaNV.Text))
             {
-                MessageBox.Show("Vui lòng chọn nhân viên cần xóa");
+                MessageBox.Show("Vui lòng chọn nhân viên cần xóa.");
+                return;
             }
-            else
+            // Xác nhận trước khi xóa
+            var confirm = MessageBox.Show(
+                $"Bạn có chắc muốn xóa nhân viên mã {txtMaNV.Text}?\nHành động này không thể hoàn tác.",
+                "Xác nhận xóa", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (confirm != DialogResult.Yes) return;
+            try
             {
                 nv.DeleteNhanVien(int.Parse(txtMaNV.Text));
-                MessageBox.Show("Xóa nhân viên thành công");
+                MessageBox.Show("Xóa nhân viên thành công.");
                 LoadNhanVien();
                 Default();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Lỗi: {ex.Message}", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

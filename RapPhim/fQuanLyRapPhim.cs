@@ -56,11 +56,11 @@ namespace GUI_RapPhim
 
         private void qLyPhim_Click(object sender, EventArgs e)
         {
-            if (isDisable)
-            {
-                MessageBox.Show("Bạn không có quyền truy cập");
-                return;
-            }
+            //if (isDisable)
+            //{
+            //    MessageBox.Show("Bạn không có quyền truy cập");
+            //    return;
+            //}
             fQuanLyPhim1.loadData();
             fQuanLyPhim1.SetupAutoComplete();
             qlThucAn1.Visible = false;

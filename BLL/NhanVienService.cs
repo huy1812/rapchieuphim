@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -12,6 +12,7 @@ namespace BLL
         public void Update(NhanVien nv)
         {
             var nhanVien = db.NhanViens.FirstOrDefault(a => a.MaNV == nv.MaNV);
+            if (nhanVien == null) throw new Exception($"Không tìm thấy nhân viên mã {nv.MaNV}.");
             nhanVien.AnhNV = nv.AnhNV;
             db.SaveChanges();
         }
@@ -26,6 +27,7 @@ namespace BLL
         public void UpdateNhanVien(NhanVien nv)
         {
             var nhanVien = db.NhanViens.FirstOrDefault(a => a.MaNV == nv.MaNV);
+            if (nhanVien == null) throw new Exception($"Không tìm thấy nhân viên mã {nv.MaNV}.");
             nhanVien.HoTen = nv.HoTen;
             nhanVien.NgaySinh = nv.NgaySinh;
             nhanVien.GioiTinh = nv.GioiTinh;

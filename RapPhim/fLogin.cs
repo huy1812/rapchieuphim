@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,8 +17,8 @@ namespace GUI_RapPhim
         {
             InitializeComponent();
         }
-        public static NhanVien nv;
         AccountService accountService = new AccountService();
+
         private void btnLogin_Click(object sender, EventArgs e)
         {
             try
@@ -36,8 +36,7 @@ namespace GUI_RapPhim
                     else
                         i = 0;
                     var nv1 = accountService.findAcc(txtUsername.Text).NhanVien;
-                    nv = nv1;
-                    fQuanLyRapPhim fQuanLyRapPhim = new fQuanLyRapPhim(i,nv1);
+                    fQuanLyRapPhim fQuanLyRapPhim = new fQuanLyRapPhim(i, nv1);
                     txtUsername.Text = "";
                     txtPassword.Text = "";
                     fQuanLyRapPhim.Show();
